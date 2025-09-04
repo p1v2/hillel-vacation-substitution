@@ -1,0 +1,10 @@
+flask==3.1.2
+psycopg2-binary==2.9.10
+flask-cors==5.0.0
+python-dotenv==1.1.0
+requests==2.32.4
+celery==5.5.3
+redis==6.4.0
+openai==1.82.0
+langchain
+langchain-openai

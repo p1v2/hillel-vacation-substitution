@@ -1,0 +1,54 @@
+services:
+  frontend:
+    build: frontend
+    ports:
+      - 3000:3000
+    volumes:
+      - ./frontend:/app
+    command: node /app/app.js
+    container_name: frontend
+    restart: always
+  app:
+    container_name: flask-app
+    build: .
+    ports:
+      - 5001:5001
+    volumes:
+      - .:/app
+    command: python app.py
+    restart: always
+    depends_on:
+      - db
+      - redis
+  job-server:
+    container_name: job-server
+    build: .
+    ports:
+      - 5002:5002
+    volumes:
+      - .:/app
+    command: celery -A job_server worker --loglevel=info
+    restart: always
+    depends_on:
+      - db
+      - redis
+  db:
+    image: postgres:16
+    container_name: flask-postgres
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - 54322:5432
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: always
+  redis:
+    image: redis:latest
+    container_name: redis
+    ports:
+      - 6379:6379
+    restart: always
+
+
+volumes:
+  postgres_data:
