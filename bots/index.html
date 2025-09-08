@@ -1,0 +1,41 @@
+<html>
+    <body>
+        <h1>Chat</h1>
+        <input type="text" id="name" placeholder="Your name" />
+        <br />
+        <input type="text" id="message" placeholder="Your message" />
+
+        <button id="send">Send</button>
+        
+        <br />
+        <h2>Messages</h3>
+        <div id="messages">
+            <ul id="area"></ul>
+        </div>
+    </body>
+    <script>
+        const socket = new WebSocket("wss://d6c6242abbca.ngrok-free.app/ws");
+
+        socket.onmessage = function(event) {
+            const message = JSON.parse(event.data);
+
+            const list = document.getElementById("area");
+            list.innerHTML += `<li><strong>${message.from_user}</strong>: ${message.text}</li>`;
+        };
+        
+        socket.onopen = function(event) {
+            console.log("WebSocket opened");
+        };
+        
+        socket.onclose = function(event) {
+            console.log("WebSocket closed");
+        };
+
+        document.getElementById("send").addEventListener("click", function() {
+            const name = document.getElementById("name").value;
+            const message = document.getElementById("message").value;
+            socket.send(JSON.stringify({ from_user: name, text: message }));
+            document.getElementById("message").value = "";
+        });
+    </script>
+</html>
