@@ -1,0 +1,189 @@
+Temperature: 0.0
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.0
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.0
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.1
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.1
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.1
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.2
+Kyiv: historic, vibrant, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.2
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.2
+Kyiv: vibrant city, rich history, beautiful architecture, cultural hub.
+
+Temperature: 0.3
+Kyiv: Historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 0.3
+Kyiv: vibrant culture, rich history, beautiful architecture, and resilient spirit.
+
+Temperature: 0.3
+Kyiv: vibrant culture, rich history, beautiful architecture, and diverse cuisine.
+
+Temperature: 0.4
+Kyiv: Historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 0.4
+Kyiv: vibrant, historic, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.4
+Kyiv: vibrant capital, rich history, beautiful architecture, cultural hub.
+
+Temperature: 0.5
+Kyiv: historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 0.5
+Kyiv: historic, vibrant, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.5
+Kyiv: vibrant, historic city with rich culture and beautiful architecture.
+
+Temperature: 0.6
+Kyiv: historical, vibrant, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.6
+Kyiv: historic city, vibrant culture, beautiful architecture, rich history.
+
+Temperature: 0.6
+Kyiv: Historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 0.7
+Kyiv: historic city, vibrant culture, beautiful architecture, rich history.
+
+Temperature: 0.7
+Kyiv: historic, vibrant, cultural hub with stunning architecture and parks.
+
+Temperature: 0.7
+Kyiv: vibrant city, rich history, cultural hub, beautiful architecture.
+
+Temperature: 0.8
+Kyiv: Historic city, vibrant culture, stunning architecture, and rich history.
+
+Temperature: 0.8
+Kyiv: vibrant, historical, cultural center; known for stunning architecture.
+
+Temperature: 0.8
+Kyiv: Historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 0.9
+Kyiv: historic, vibrant, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.9
+Kyiv: historical, vibrant, cultural hub with beautiful architecture and parks.
+
+Temperature: 0.9
+Kyiv: historical city, vibrant culture, beautiful architecture, rich heritage, lively atmosphere.
+
+Temperature: 1.0
+Kyiv: vibrant city, rich history, beautiful architecture, cultural hub, resilient.
+
+Temperature: 1.0
+Kyiv: historical, vibrant, cultural hub with stunning architecture and parks.
+
+Temperature: 1.0
+Kyiv: historic city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 1.1
+Kyiv: historical city, vibrant culture, beautiful architecture, and rich history.
+
+Temperature: 1.1
+Kyiv: historic city, vibrant culture, stunning architecture, vital political center.
+
+Temperature: 1.1
+Kyiv: vibrant, historic city with rich culture and beautiful architecture.
+
+Temperature: 1.2
+Kyiv: vibrant, historic, cultural, diverse, bustling, beautiful, resilient, riverside, majestic, inviting.
+
+Temperature: 1.2
+Kyiv: vibrant city, rich history, beautiful architecture, cultural hub.
+
+Temperature: 1.2
+Kyiv: vibrant capital with rich history, culture, and stunning architecture.
+
+Temperature: 1.3
+Kyiv: vibrant city, rich history, culture, churches, and beautiful landscapes.
+
+Temperature: 1.3
+Kyiv: Historic city featuring beautiful architecture, vibrant culture, and parks.
+
+Temperature: 1.3
+Kyiv: Vibrant, historical city with modern culture and rich heritage.
+
+Temperature: 1.4
+Kyiv: historic city known for rich culture, architecture, and independence.
+
+Temperature: 1.4
+Kyiv: vibrant culture, rich history, beautiful architecture, along the Dnieper.
+
+Temperature: 1.4
+Kyiv is the capital of Ukraine, known for historical and cultural significance.
+
+Temperature: 1.5
+Kyiv: City of rich history, stunning architecture, and vibrant culture.
+
+Temperature: 1.5
+Kyiv: vibrant city known for history, culture, and beautiful architecture.
+
+Temperature: 1.5
+Kyiv, the capital of Ukraine, is rich in history and culture.
+
+Temperature: 1.6
+Kyiv's vibrant culture, rich history, beautiful architecture, and bustling life.
+
+Temperature: 1.6
+Kyiv: vibrant capital with rich history, iconic landmarks, and culture.
+
+Temperature: 1.6
+Kyiv: vibrant, historic, cultural hub with modern and ancient allure.
+
+Temperature: 1.7
+Kyiv: vibrant metropolis, cultural center, historic architecture, passion, resilience.
+
+Temperature: 1.7
+Kyiv: vibrant culture, historical architecture, Dnipro River, political hub.
+
+Temperature: 1.7
+Kyiv: vibrant, historic capital known for culture, architecture, and resilience.
+
+Temperature: 1.8
+Kyiv: historical, vibrant, beautiful, cultural center on Dnieper River.
+
+Temperature: 1.8
+Kyiv: vibrant, historic, cultural hub with iconic architecture and rivers.
+
+Temperature: 1.8
+Kyiv, Ukraine's capital, rich in history, culture, and vibrant atmosphere.
+
+Temperature: 1.9
+Kyiv: historic city with rich culture, beautiful architecture, vibrant nightlife.
+
+Temperature: 1.9
+Kyiv: Historic city on Dnipro River, vibrant culture and architecture.
+
+Temperature: 1.9
+Kyiv: vibrant, historical, cultural hub, anchored by the Dnieper River.
+
+Temperature: 2.0
+Kyiv: Historical city known for architecture, culture, vibrant atmosphere, rivers.
+
+Temperature: 2.0
+Kyiv: historical, vibrant, complex of architecture, rich cultural heritage, bridge between East and West.
+
+Temperature: 2.0
+Kyiv: vibrant heritage, historical architecture, Dnipro River views, cultural influence.
+
